@@ -1,0 +1,2 @@
+Dozwolony stos dla programu w systemie operacyjnym może być niewystarczający dla większych wartości, wyrzucając błąd typu segmentation fault.
+mccarthy.cpp
